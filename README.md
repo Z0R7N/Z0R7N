@@ -37,5 +37,6 @@ Selenium и Selenide, сейчас — тест-дизайн, документа
 
 #### Контакты
 
+- Email: dmtrii.a@gmail.com
 - Почта: 6097544@mail.ru
 - Резюме: hh.ru
