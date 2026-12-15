@@ -39,4 +39,4 @@ Selenium и Selenide, сейчас — тест-дизайн, документа
 
 - Email: dmtrii.a@gmail.com
 - Почта: 6097544@mail.ru
-- Резюме: hh.ru
+- Резюме: [hh.ru](https://novgorod.hh.ru/resume/2e31369aff093a182a0039ed1f50386b6b6478)
