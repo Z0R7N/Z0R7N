@@ -38,8 +38,13 @@ Selenium и Selenide, сейчас - тест-дизайн, документац
 
 | Проект | Что это | Стек |
 |---|---|---|
-| [NBA](https://github.com/Z0R7N/NBA) | Автотесты: pytest + Selenium WebDriver | Python |
-| [ASTA_5](https://github.com/Z0R7N/ASTA_5) | Автотесты: Java + Maven + Selenium | Java |
+| [ASTA_1](https://github.com/Z0R7N/ASTA_1) | Корзина: добавление, удаление, подсчёт; найден дефект | Java, Cucumber, Selenide |
+| [ASTA_3](https://github.com/Z0R7N/ASTA_3) | Форма профиля с загрузкой фото | Java, Maven, Selenium |
+| [ASTA_4](https://github.com/Z0R7N/ASTA_4) | Форма заявки | Java, Cucumber, Selenide |
+| [ASTA_5](https://github.com/Z0R7N/ASTA_5) | Загрузка файла и проверка содержимого | Java, Maven, Selenium |
+| [ASTA_6](https://github.com/Z0R7N/ASTA_6) | Авторизация и проверка контента | Java, Cucumber, Selenide |
+| [ASTA_8](https://github.com/Z0R7N/ASTA_8) | Форма оплаты картой | Java, Cucumber, Selenide |
+| [NBA](https://github.com/Z0R7N/NBA) | Вход, корзина, игры: pytest + Selenium | Python, pytest, Selenium |
 
 #### Контакты
 
