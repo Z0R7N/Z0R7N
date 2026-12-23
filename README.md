@@ -24,6 +24,7 @@ Selenium и Selenide, сейчас - тест-дизайн, документац
 | Проект | Что это | Стек |
 |---|---|---|
 | [ai-qa-docs](https://github.com/Z0R7N/ai-qa-docs) | Проверка документации от LLM: чек-лист 40 проверок, 10 тест-кейсов, разбор 11 ошибок модели | Markdown |
+| [qa-api-restful-booker](https://github.com/Z0R7N/qa-api-restful-booker) | Postman-коллекция: 12 запросов, 25 автотестов, CRUD и негативные сценарии | Postman, JavaScript |
 
 #### Разработка
 
