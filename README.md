@@ -25,6 +25,7 @@ Selenium и Selenide, сейчас - тест-дизайн, документац
 |---|---|---|
 | [ai-qa-docs](https://github.com/Z0R7N/ai-qa-docs) | Проверка документации от LLM: чек-лист 40 проверок, 10 тест-кейсов, разбор 11 ошибок модели | Markdown |
 | [qa-api-restful-booker](https://github.com/Z0R7N/qa-api-restful-booker) | Postman-коллекция: 12 запросов, 25 автотестов, CRUD и негативные сценарии | Postman, JavaScript |
+| [cnc-software-qa](https://github.com/Z0R7N/cnc-software-qa) | Тестирование bCNC 1.0.4: 10 G-code программ, 2 дефекта — issue #2069, #2070 | bCNC, G-code |
 
 #### Разработка
 
